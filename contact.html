@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: red;
+            font-size: 26px;
+            color: #fff;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: center;
+
+        }
+
+        li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            font-size: 20px;
+        }
+
+        header {
+            color: black;
+            padding: 10px 0;
+        }
+
+
+
+        .contact {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+
+            border-radius: 5px;
+
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 80px;
+            padding-top: 80px;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact form label {
+            margin-top: 10px;
+        }
+
+        .contact form input,
+        .contact form select,
+        .contact form textarea {
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 3px;
+            border: 1px solid black;
+            color: black;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            color: white;
+            font-size: 40px;
+            padding-left: 20px;
+            padding: 5px;
+        }
+
+        .contact form button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: black;
+            color: #fff;
+            border: double;
+            border-radius: 3px;
+
+        }
+
+        fieldset {
+            border: 5px double black;
+            padding: 20px;
+            margin-top: 20px;
+            width: 400px;
+            border-radius: 40px;
+
+        }
+
+        legend {
+            font-weight: bold;
+            padding: 5 10px;
+            background-color: blue;
+            color: #fff;
+        }
+
+        input::placeholder {
+            color: black;
+            font-size: 20px;
+        }
+
+        options {
+            color: black;
+            font-size: 20px;
+        }
+
+        Button {
+            font-size: 20px;
+        }
+
+        select {
+            font-size: 20px;
+        }
+
+        h3 {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Accueil.html">Accueil</a></li>
+                <li><a href="A propos.html">A propos</a></li>
+                <li><a href="projet.html">projets</a></li>
+                <li><a href="formation.html">formation</a></li>
+                <li><a href="contact.html">contact</a></li>
+
+
+                <section class="contact">
+
+                    <h2>contacts</h2>
+
+
+                    <div class="contact container">
+                        <Fieldset>
+                            <legend>Contactez-moi</legend>
+                            <form action="formulaire">
+                                <label for="Nom">Nom</label> <br>
+                                <input type="text" id="Nom" name="Nom" placeholder="votre nom"> <br>
+                                <label for="prénom">prénom</label> <br>
+                                <input type="text" id="prénom" name="prénom" placeholder="votre prénom"> <br>
+                                <label for="Email">Email</label> <br>
+                                <input type="text" id="Email" name="Email" placeholder="votre Email"> <br>
+                                <label for="sujet">sujet</label> <br>
+                                <select id="sujet" name="sujet"> <br>
+                                    <option value="sujet"> choisir un sujet</option>
+                                    <option value="stage">demande de stage</option>
+                                    <option value="projet">projet</option>
+                                    <option value="autres">autres</option>
+                                    <label for="message">message</label>
+                                </select>
+                        </Fieldset> <br>
+
+                        <textarea name="message" id="message"></textarea> <br>
+                        <button type="submit">Envoyer</button> <br>
+                        </form>
+                        <Fieldset>
+                            <legend>Informations de contact</legend>
+                            <div class="infos">
+                                <h3>mes contacts</h3> <br>
+                                <p>Email: ndeyefallndoye@gmail.com</p> <br>
+                                <p>GitHub: https://github.com/ndeyefallndoye</p> <br>
+                            </div>
+
+                    </div>
+                    </Fieldset>
+                </section>
+
+                <body id="top">
+                    <h1>Bienvenue sur mon portfolio</h1> <br>
+
+                    <footer>
+                        <p>Ndeye Fall Ndoye---2026</p> <br>
+                        <P>
+                            <a href="ndeyefallndoye1@gmail.com">Me contacter par email</a> <br>
+                            <a href=" https://github.com/ndeyefallndoye">Mon profil GitHub</a> <br>
+                        </P>
+                        <p><a href="#top">Retour en haut de page</a></p>
+                    </footer>
+
+                </body>
+</body>
+
+</html>
